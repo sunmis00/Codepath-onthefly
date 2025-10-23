@@ -1,0 +1,29 @@
+{
+  "name": "codepath-onthefly",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "npm run reset && nodemon --require dotenv/config server/server.js",
+    "reset": "cd server/config && node --require dotenv/config reset.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunmis00/Codepath-onthefly.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sunmis00/Codepath-onthefly/issues"
+  },
+  "homepage": "https://github.com/sunmis00/Codepath-onthefly#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3"
+  }
+}
